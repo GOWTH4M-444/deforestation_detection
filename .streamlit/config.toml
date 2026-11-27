@@ -1,0 +1,14 @@
+[server]
+maxUploadSize = 2048          # MB; Sentinel-2 exports are large
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#10b981"          # forest emerald
+backgroundColor = "#0a1420"       # deep slate
+secondaryBackgroundColor = "#112032"
+textColor = "#e5edf5"
+font = "sans serif"
